@@ -1,0 +1,28 @@
+h1{
+    color: rgb(255, 0, 0);
+    font-size:40px;
+}
+p{
+    color: rgb(248, 139, 6);
+}
+div{
+    width: 100px;
+    height: 100px;
+    background: aqua;
+    margin-bottom: 20px;
+
+}
+div p{
+    color: black;
+}
+.mim{
+    color: beige;
+    text-align: right;
+}
+.first_dip{
+    background-color: blue;
+}
+.first_dip p{
+    color: azure;
+
+}
